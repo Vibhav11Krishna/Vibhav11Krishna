@@ -47,12 +47,6 @@
 
 ---
 
-##  GitHub Stats
-
-![Pulkit's GitHub stats](https://github-readme-stats.vercel.app/api?username=Vibhav11Krishna&show_icons=true&theme=tokyonight)
-
----
-
 ##  GitHub Streak
 
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Vibhav11Krishna&theme=tokyonight)
