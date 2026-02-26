@@ -42,9 +42,14 @@
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 
 ###  Tools & Platforms
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white)
 
+##  Version Control & Deployment
+
+![Git](https://img.shields.io/badge/Git-Version%20Control-orange?logo=git)
+![GitHub](https://img.shields.io/badge/GitHub-Repository-black?logo=github)
+![Vercel](https://img.shields.io/badge/Vercel-Deployment-black?logo=vercel)
+![InfinityFree](https://img.shields.io/badge/InfinityFree-Hosting-blue)
 ---
 
 ##  GitHub Streak
