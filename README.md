@@ -1,7 +1,7 @@
 #  Hi, I'm Pulkit Krishna
 
  B.Tech CSE Student (2023–2027)  
- Full Stack Developer  
+ Full Stack Developer | AI-ML | Cybersecurity Expert
  India  
  Passionate about building scalable and user-friendly web applications  
 
