@@ -95,9 +95,8 @@
 ---
 
 ## 🏆 GitHub Trophies
-
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Vibhav11Krishna&theme=radical&no-frame=false&no-bg=true&margin-w=4" alt="GitHub Trophies" />
+  <img src="https://github-profile-trophy.vercel.app/?username=Vibhav11Krishna&theme=radical&no-frame=false&no-bg=true" alt="GitHub Trophies" />
 </p>
 
 ---
@@ -111,9 +110,8 @@
 ---
 
 ### 🔝 Top Contributed Repo
-
 <p align="center">
-  <img src="https://github-contributor-stats.vercel.app/api?username=Vibhav11Krishna&limit=5&theme=dark&combine_all_yearly_contributions=true" alt="Top Contributed Repos" />
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Vibhav11Krishna&repo=Vibhav11Krishna&theme=radical&hide_border=true" alt="Top Repo" />
 </p>
 
 ---
