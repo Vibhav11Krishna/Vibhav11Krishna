@@ -70,11 +70,17 @@
 
 ---
 
-## 🏆 GitHub Trophies
+# 🚀 Recent Projects & Systems
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Vibhav11Krishna&theme=radical&no-frame=false&no-bg=true&margin-w=4" alt="GitHub Trophies" />
-</p>
+<div align="center">
+
+| Project Name | Description & Tech Stack | Link |
+| :--- | :--- | :--- |
+| **Enterprise Management Suite** | Full-stack operational management system for enterprise accounting and automated records. | [View Project](https://github.com/Vibhav11Krishna) |
+| **Salon Billing & Management System** | Lightweight, responsive web billing portal featuring automated digital client delivery workflows. | [View Project](https://github.com/Vibhav11Krishna) |
+| **AI-Integrated Web Workflows** | Low-latency LLM and machine learning model integration layers for automated web insights. | [View Project](https://github.com/Vibhav11Krishna) |
+
+</div>
 
 ---
 
@@ -86,14 +92,8 @@
 
 ---
 
-### 🔝 Top Contributed Repo
 
-<p align="center">
-  <img src="https://github-contributor-stats.vercel.app/api?username=Vibhav11Krishna&limit=5&theme=dark&combine_all_yearly_contributions=true" alt="Top Contributed Repos" />
-</p>
 
 ---
 
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=Vibhav11Krishna&icon=0&color=0" alt="Visitor Count" />
-</div>
+https://komarev.com/ghpvc/?username=Vibhav11Krishna&color=brightgreen&style=flat-square&label=PROFILE+VIEWS" alt="Profile View Counter" />
