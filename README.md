@@ -1,6 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=wavy&height=220&color=gradient&customColorList=6,11,24&text=Pulkit%20Krishna&fontColor=fff&fontSize=50&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20|%20AI-ML%20Enthusiast%20|%20Cybersecurity%20Student&descSize=15&descAlignY=62" alt="Header Banner" />
-</div>
+
 
 <div align="center">
   
