@@ -94,6 +94,6 @@
 
 
 
----
-
-https://komarev.com/ghpvc/?username=Vibhav11Krishna&color=brightgreen&style=flat-square&label=PROFILE+VIEWS" alt="Profile View Counter" />
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=Vibhav11Krishna&color=brightgreen&style=flat-square&label=PROFILE+VIEWS" alt="Profile View Counter" />
+</div>
